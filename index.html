@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Project Dashboard</h1>
+
+    <!-- Search Bar -->
+    <div class="search-bar">
+      <input type="text" placeholder="Search projects..."/>
+      <button>Search</button>
+    </div>
+
+    <!-- Filters -->
+    <div class="filters">
+      <select>
+        <option>All Statuses</option>
+        <option>Active</option>
+        <option>Completed</option>
+        <option>Pending</option>
+      </select>
+      <select>
+        <option>All Categories</option>
+        <option>Design</option>
+        <option>Development</option>
+        <option>Marketing</option>
+      </select>
+      <select>
+        <option>All Dates</option>
+        <option>Today</option>
+        <option>This Week</option>
+        <option>This Month</option>
+      </select>
+    </div>
+
+    <!-- Results Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>Project Name</th>
+          <th>Status</th>
+          <th>Category</th>
+          <th>Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Website Redesign</td>
+          <td><span class="status active">Active</span></td>
+          <td>Design</td>
+          <td>28 Sept 2025</td>
+        </tr>
+        <tr>
+          <td>Mobile App</td>
+          <td><span class="status completed">Completed</span></td>
+          <td>Development</td>
+          <td>15 Sept 2025</td>
+        </tr>
+        <tr>
+          <td>SEO Campaign</td>
+          <td><span class="status pending">Pending</span></td>
+          <td>Marketing</td>
+          <td>01 Oct 2025</td>
+        </tr>
+        <tr>
+          <td>Brand Identity</td>
+          <td><span class="status active">Active</span></td>
+          <td>Design</td>
+          <td>29 Sept 2025</td>
+        </tr>
+        <tr>
+          <td>API Integration</td>
+          <td><span class="status active">Active</span></td>
+          <td>Development</td>
+          <td>29 Sept 2025</td>
+        </tr>
+        <tr>
+          <td>Social Media Strategy</td>
+          <td><span class="status completed">Completed</span></td>
+          <td>Marketing</td>
+          <td>20 Sept 2025</td>
+        </tr>
+        <tr>
+          <td>Dashboard UI</td>
+          <td><span class="status pending">Pending</span></td>
+          <td>Design</td>
+          <td>05 Oct 2025</td>
+        </tr>
+        <tr>
+          <td>Backend Optimization</td>
+          <td><span class="status active">Active</span></td>
+          <td>Development</td>
+          <td>27 Sept 2025</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
